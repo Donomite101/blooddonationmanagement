@@ -1,0 +1,12 @@
+{
+  "name": "blood-donation-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VitalPulse Blood Donation Management System (React + Express + SQLite)",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js"
+  }
+}
